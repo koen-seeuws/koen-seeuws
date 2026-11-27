@@ -3,6 +3,7 @@
 - [Arduino Multishield Snake](https://github.com/koen-seeuws/arduino-multishield-snake)
 - [The Code Kitchen](https://github.com/koen-seeuws/the-code-kitchen)
 - [Lucky Slots](https://github.com/koen-seeuws/lucky-slots)
+- [My Game Collection](https://github.com/koen-seeuws/my-game-collection)
 
 ## Presentations
 - [29/11/2024 - Hack Your Future - Building a Web API in ASP.NET](https://github.com/involved-it/Hack-Your-Future-2024-Finished-API)
