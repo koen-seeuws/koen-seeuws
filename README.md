@@ -4,6 +4,7 @@
 - [The Code Kitchen](https://github.com/koen-seeuws/the-code-kitchen)
 - [Lucky Slots](https://github.com/koen-seeuws/lucky-slots)
 - [My Game Collection](https://github.com/koen-seeuws/my-game-collection)
+- [Famke's Makeup Collection](https://github.com/koen-seeuws/famkes-makeup-collection)
 - [Volvo MCP](https://github.com/koen-seeuws/volvo-mcp)
 
 ## Presentations
